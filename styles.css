@@ -317,3 +317,117 @@ button {
   color: var(--color-text-muted);
   line-height: 1.9;
 }
+
+/* ============================================================
+   MENTORÍA
+============================================================ */
+.mentoria {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--section-padding);
+  border-bottom: 1px solid #ddd6ca;
+}
+
+.mentoria__grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.mentoria__subheading {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--color-text);
+  margin-bottom: 14px;
+  margin-top: 36px;
+}
+
+.mentoria__subheading:first-child {
+  margin-top: 0;
+}
+
+.mentoria__body {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 300;
+  color: var(--color-text-muted);
+  line-height: 1.95;
+}
+
+.mentoria__card {
+  background: var(--color-bg-alt);
+  border-top: 3px solid var(--color-accent);
+  padding: 32px;
+}
+
+.mentoria__card-label {
+  font-family: var(--font-body);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.mentoria__card-text {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--color-text-muted);
+  line-height: 1.85;
+  margin-bottom: 28px;
+}
+
+/* ============================================================
+   BUTTONS — used in mentoria and contacto
+============================================================ */
+.btn {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 15px 24px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+  text-align: center;
+}
+
+.btn--primary {
+  background: var(--color-text);
+  color: var(--color-bg);
+  border: 1px solid var(--color-text);
+  width: 100%;
+  display: block;
+}
+
+.btn--primary:hover {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.btn--outline {
+  border: 1px solid var(--color-text);
+  color: var(--color-text);
+  background: transparent;
+}
+
+.btn--outline:hover {
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+.btn--outline-muted {
+  border: 1px solid var(--color-text-muted);
+  color: var(--color-text-muted);
+  background: transparent;
+}
+
+.btn--outline-muted:hover {
+  background: var(--color-text-muted);
+  color: var(--color-bg);
+}
