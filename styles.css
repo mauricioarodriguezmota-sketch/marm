@@ -431,3 +431,69 @@ button {
   background: var(--color-text-muted);
   color: var(--color-bg);
 }
+
+/* ============================================================
+   CONTACTO
+============================================================ */
+.contacto {
+  padding: var(--section-padding);
+  border-top: 1px solid #ddd6ca;
+}
+
+.contacto__inner {
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contacto__headline {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5.5vw, 64px);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--color-text);
+  line-height: 1.0;
+  margin-bottom: 10px;
+}
+
+.contacto__sub {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--color-text-muted);
+  letter-spacing: 1.5px;
+  margin-bottom: 36px;
+}
+
+.contacto__btns {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+/* ============================================================
+   FOOTER
+============================================================ */
+.footer {
+  background: var(--color-nav);
+  padding: 22px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer__logo {
+  font-family: var(--font-body);
+  font-weight: 600;
+  letter-spacing: 5px;
+  font-size: 11px;
+  color: var(--color-bg);
+  text-transform: uppercase;
+}
+
+.footer__copy {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 300;
+  color: #555;
+}
