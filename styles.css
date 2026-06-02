@@ -501,3 +501,100 @@ button {
   font-weight: 300;
   color: #999;
 }
+
+/* ============================================================
+   RESPONSIVE — TABLET (≤1024px)
+============================================================ */
+@media (max-width: 1024px) {
+  .hero {
+    grid-template-columns: 1fr 340px;
+  }
+
+  .hero__content {
+    padding: 48px 36px 48px 48px;
+  }
+
+  .sobre-mi__grid {
+    gap: 40px;
+  }
+
+  .mentoria__grid {
+    gap: 40px;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE — MOBILE (≤768px)
+============================================================ */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 56px 24px;
+  }
+
+  .nav {
+    padding: 16px 24px;
+  }
+
+  /* Hero: photo on top, text below */
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .hero__photo {
+    order: -1;
+    height: 380px;
+  }
+
+  .hero__content {
+    padding: 40px 24px 48px;
+  }
+
+  /* Sobre mí: single column */
+  .sobre-mi__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .sobre-mi__stats {
+    border-left: none;
+    border-top: 2px solid var(--color-accent);
+    padding-left: 0;
+    padding-top: 28px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+
+  .stats-label {
+    grid-column: 1 / -1;
+    margin-bottom: 8px;
+  }
+
+  /* Enfoque: single column */
+  .enfoque__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  /* Mentoría: single column */
+  .mentoria__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  /* Contacto: stack buttons */
+  .contacto__btns {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contacto__btns .btn {
+    width: 200px;
+  }
+
+  .footer {
+    padding: 20px 24px;
+  }
+}
