@@ -238,6 +238,10 @@ button {
   line-height: 1.95;
 }
 
+.sobre-mi__body + .sobre-mi__body {
+  margin-top: 18px;
+}
+
 .sobre-mi__stats {
   border-left: 2px solid var(--color-accent);
   padding-left: 28px;
@@ -495,5 +499,5 @@ button {
   font-family: var(--font-body);
   font-size: 11px;
   font-weight: 300;
-  color: #555;
+  color: #999;
 }
