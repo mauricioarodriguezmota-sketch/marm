@@ -275,3 +275,45 @@ button {
   color: var(--color-text-muted);
   letter-spacing: 0.5px;
 }
+
+/* ============================================================
+   MI ENFOQUE
+============================================================ */
+.enfoque {
+  background: var(--color-bg-alt);
+  padding: var(--section-padding);
+}
+
+.enfoque__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.enfoque__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+
+.enfoque__pilar {
+  border-top: 2px solid var(--color-text);
+  padding-top: 20px;
+}
+
+.enfoque__title {
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: var(--color-text);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.enfoque__desc {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--color-text-muted);
+  line-height: 1.9;
+}
